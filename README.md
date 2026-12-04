@@ -2,32 +2,25 @@
 
 A Minecraft Java **26.3 Fabric** horror-survival modpack project.
 
-**Style:** slow-burn stalking horror, strange events, creepy exploration, extra creatures, and oppressive atmosphere.  
-**Performance target:** older gaming laptops; shaders disabled by default.  
-**Launcher target:** CurseForge.
+- **Loader:** Fabric 0.19.5
+- **Java:** 25
+- **Launcher target:** CurseForge
+- **Style:** slow-burn hauntings, stalker entities, eerie events, and a horror dimension
+- **Performance:** shaders off by default; tuned for modest gaming laptops
 
-## What's in the pack
+## Files
 
-The expanded roster is in [MODLIST.md](MODLIST.md). It includes From The Fog, Whisper Dwellers, Araz, A Breach Happened, The Deep Void, and a wider set of optional 26.3 horror encounters, plus ambience and performance candidates.
+- [manifest.json](manifest.json) — pinned CurseForge project/file IDs for the 26.3 Fabric profile.
+- [MODLIST.md](MODLIST.md) — full mod roster, library dependencies, and excluded mods.
 
-## Important status
+## Important build status
 
-This repository now contains the full curated roster and build rules. It is **not yet a finished downloadable CurseForge ZIP**. The exact 26.3 Fabric file IDs and required dependency versions must be pinned, then the pack must be launched and tested. I will not invent file IDs or mix loaders just to make an export look complete.
+The pinned manifest has been committed, but this repository does **not** yet contain a finished importable ZIP. The CurseForge launcher still needs to resolve the manifest, and the profile must be launched and tested. Do not treat this as a tested release yet.
 
-## Bloodbath Godzilla request
-
-The older Bloodbathen/Godzilla-style mod identified earlier does not have a confirmed 26.3 Fabric build. It is excluded from this profile rather than adding an incompatible jar. A true port would be a separate development project.
-
-## Performance
-
-- Shaders off by default.
-- Keep textures at 16x.
-- Use a modest view distance and simulation distance.
-- Add creature mods in batches so spawn conflicts can be identified.
-- Back up worlds before changing dimensions or world-generation mods.
+The old Bloodbathen/Godzilla-style mod does not have a confirmed 26.3 Fabric build, so it is not included. A compatible original creature mod would be a separate development project.
 
 ## Install target
 
-When the export is complete: CurseForge App → Minecraft → Create Custom Profile → Import from ZIP.
+Once packaged as a ZIP: CurseForge App → Minecraft → Create Custom Profile → Import from ZIP.
 
-See [MODLIST.md](MODLIST.md) for the compatibility and export checklist.
+See [MODLIST.md](MODLIST.md) for the compatibility checklist.
