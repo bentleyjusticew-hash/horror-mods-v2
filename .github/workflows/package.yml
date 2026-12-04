@@ -22,12 +22,12 @@ jobs:
       - name: Create CurseForge import ZIP
         run: |
           mkdir -p dist overrides
-          zip -r dist/ABYSSAL-HORROR-0.2.0.zip manifest.json overrides
+          zip -r dist/ABYSSAL-HORROR-0.1.0.zip manifest.json overrides
 
       - name: Upload pack ZIP
         uses: actions/upload-artifact@v4
         with:
-          name: ABYSSAL-HORROR-0.2.0
-          path: dist/ABYSSAL-HORROR-0.2.0.zip
+          name: ABYSSAL-HORROR-0.1.0
+          path: dist/ABYSSAL-HORROR-0.1.0.zip
           if-no-files-found: error
           retention-days: 14
