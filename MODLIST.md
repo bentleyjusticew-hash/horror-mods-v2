@@ -1,33 +1,64 @@
-# ABYSSAL HORROR — Mod list
+# ABYSSAL HORROR — 26.3 mod roster
 
-**Target:** Minecraft 26.3 · **Loader:** Fabric  
-Only entries with a 26.3 release/build and Fabric support shown on their project page or current CurseForge listing are included below. Some are beta builds; back up worlds before testing.
+**Target:** Minecraft Java 26.3  
+**Loader:** Fabric  
+**Profile:** Single-player first; multiplayer only where each mod supports it.  
+**Rule:** Never mix Forge/NeoForge jars into this Fabric profile.
 
-## Core horror
+This is the expanded roster based on current CurseForge 26.3 search listings. The exact downloadable file for every project still needs to be pinned and checked before a final CurseForge export is made. A project appearing in a 26.3 search is not, by itself, proof that every file or dependency is compatible.
 
-| Mod | What it adds | 26.3 / Fabric status | Notes |
-|---|---|---|---|
-| [From The Fog](https://www.curseforge.com/minecraft/mc-mods/from-the-fog/files/9600519) | Herobrine-style sightings and haunting | Confirmed 26.3; Fabric/Forge/NeoForge file | Release v1.11.4; file ID 9600519 |
-| [Whisper Dwellers](https://www.curseforge.com/minecraft/mc-mods/whisper-dwellers) | Three creatures, whispers, flashlight, VHS-style presentation, and an abyss dimension | Confirmed 26.3 Fabric | Requires Fabric API; project says Fabric Loader 0.19.5+ and Java 25 |
-| [Araz (The Anomaly)](https://www.curseforge.com/minecraft/mc-mods/araz-the-anomaly/files/all) | An entity that learns from player behavior | Confirmed 26.3 Fabric build | Current listed Fabric build is beta; GeckoLib and Fabric API requirements must be pinned |
-| [A Breach Happened](https://www.curseforge.com/minecraft/mc-mods/a-breach-happened/files/all?page=1&pageSize=20&showAlphaFiles=hide&version=26.3) | Psychological horror, entities, strange events, sounds, and story | Confirmed 26.3; Fabric is among listed loaders | Confirm exact Fabric artifact and dependencies before export |
-| [The Deep Void (Unofficial Port)](https://www.curseforge.com/minecraft/mc-mods/the-deep-void-unofficial-port) | A horror dimension beneath bedrock | Listed for 26.3; Fabric + another loader | Unofficial port; optional and needs a separate stability test |
-| [Server-Side Horror](https://www.curseforge.com/minecraft/mc-mods/server-side-horror) | Configurable ambient horror | Listed for 26.3; Fabric + another loader | Good candidate for server-driven atmosphere |
-| [Face of Horror](https://www.curseforge.com/minecraft/mc-mods/face-of-horror) | A watcher/stalker-style horror element | Listed for 26.3; Fabric + another loader | Add after checking its current file and dependencies |
+## Main horror roster
 
-## Atmosphere / utility candidates
-
-| Mod | Purpose | Status |
+| Project | Role | Selection notes |
 |---|---|---|
-| [Presence Footsteps](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps) | More detailed block-dependent footsteps | Candidate; verify exact 26.3 Fabric file before adding |
-| [The Graveyard](https://www.curseforge.com/minecraft/mc-mods/the-graveyard) | Graveyards, crypts, undead, and haunted structures | 26.3 is reported on the main project for Fabric/NeoForge; verify exact Fabric file and dependencies |
+| [From The Fog](https://www.curseforge.com/minecraft/mc-mods/from-the-fog) | Slow-burn Herobrine-style haunting | Core pick; use its 26.3 Fabric file. |
+| [Whisper Dwellers](https://www.curseforge.com/minecraft/mc-mods/whisper-dwellers) | Multiple stalking creatures, whispers, and an abyss dimension | Core pick; check Fabric API and loader requirements. |
+| [Araz (The Anomaly)](https://www.curseforge.com/minecraft/mc-mods/araz-the-anomaly) | Adaptive stalker that learns player behavior | Beta-style build; check GeckoLib and Fabric API. |
+| [A Breach Happened](https://www.curseforge.com/minecraft/mc-mods/a-breach-happened) | Psychological horror, events, entities, and story | Core pick; choose Fabric artifact only. |
+| [The Deep Void (Unofficial Port)](https://www.curseforge.com/minecraft/mc-mods/the-deep-void-unofficial-port) | Horror dimension beneath bedrock | Optional; unofficial port, test separately. |
+| [Face of Horror](https://www.curseforge.com/minecraft/mc-mods/face-of-horror) | Stalker-style encounters | Optional encounter mod. |
+| [Hollow Steve [HORROR]](https://www.curseforge.com/minecraft/mc-mods/hollow-steve-horror) | Persistent horror boss/stalker | Optional; check spawn frequency and difficulty config. |
+| [Glimero Horror](https://www.curseforge.com/minecraft/mc-mods/glimero-horror) | Night-spawning tentacled horror | Optional encounter mod. |
+| [The Inverted [Horror NPC]](https://www.curseforge.com/minecraft/mc-mods/the-inverted-horror-npc) | Mysterious hostile NPC | Optional; test with other spawn systems. |
+| [Shadeweaver — Horror Spider](https://www.curseforge.com/minecraft/mc-mods/shadeweaver-horror-spider) | Stalking spider encounter | Optional; can be disabled if too many hostile spawns. |
+| [HIKI: The Unseen Horror](https://www.curseforge.com/minecraft/mc-mods/hiki-the-unseen-horror) | Additional horror mobs and events | Optional; verify exact Fabric file. |
+| [The Reliquary [Horror NPC]](https://www.curseforge.com/minecraft/mc-mods/the-reliquary-horror-npc) | Flying horror encounter | Optional; verify exact Fabric file. |
+| [Giant Alex Reimagined](https://www.curseforge.com/minecraft/mc-mods/giant-alex-reimagined) | Giant-creature creepypasta encounter | Optional; check config and spawn balance. |
+| [Lucas (Horror)](https://www.curseforge.com/minecraft/mc-mods/lucas-horror) | Creepypasta-inspired creature | Optional. |
+| [Elias Brine: A Herobrine Haunting](https://www.curseforge.com/minecraft/mc-mods/elias-brine-a-herobrine-haunting) | Herobrine-inspired strange encounters | Optional; may overlap with From The Fog. |
+| [World 1.Old](https://www.curseforge.com/minecraft/mc-mods/world-1-old) | Alpha-era atmosphere, structures, and entities | Optional exploration layer. |
+| [Watching Dark](https://www.curseforge.com/minecraft/mc-mods/watching-dark) | Unsettling presence watching the player | Optional atmosphere layer. |
 
-## Deliberately excluded for now
+## Atmosphere and quality
 
-- **The Man From The Fog** and the original **Cave Dweller Reimagined**: their well-known releases are for older Minecraft versions, not a verified 26.3 Fabric build.
-- **Shaders:** not enabled by default; performance comes first.
-- **Create:** not part of the horror core. It can be considered as an optional add-on after confirming the exact 26.3 Fabric file and testing performance.
+| Project | Role | Selection notes |
+|---|---|---|
+| [Spooky Doors](https://www.curseforge.com/minecraft/mc-mods/spooky-doors) | Doors behave in unsettling ways | 26.3 Fabric listing; strong atmosphere pick. |
+| [Presence Footsteps](https://www.curseforge.com/minecraft/mc-mods/presence-footsteps) | More detailed surface-dependent footsteps | Use the 26.3 Fabric build; client-side audio. |
+| [Sodium](https://modrinth.com/mod/sodium) | Rendering performance | Include only a matching 26.3 Fabric release. |
+| Fabric API | Common Fabric dependency | Pin the exact build required by selected mods. |
+| GeckoLib | Animated entity library | Include if the chosen Araz build requires it. |
 
-## Important
+## Special request: Bloodbath Godzilla
 
-Do not put Forge or NeoForge JARs into this Fabric profile. A mod being listed for Minecraft 26.3 does not automatically mean its Fabric file is available. The CurseForge export should only be generated after each selected artifact and required library has been pinned.
+The Bloodbathen/Godzilla-style mod previously identified is for an older Forge version, not this 26.3 Fabric profile. It is **not included** because it would make the pack fail to load. A proper port would require the original author's permission where applicable, new 3D assets/animations, and a compatible Fabric implementation. Do not add its old jar to this profile.
+
+## Pack tuning
+
+- Start with the core horror mods, then add optional creature mods in small batches.
+- Keep shaders off by default and use a 16x resource pack.
+- Reduce or disable overlapping spawn systems if nights become unplayable.
+- Back up worlds before adding/removing world-generation or dimension mods.
+- Test a new world before using an existing survival save.
+- Keep client-only mods off a dedicated server unless their project explicitly supports server use.
+
+## Export gate
+
+Before creating a CurseForge import ZIP, pin each selected project to its exact 26.3 Fabric file and verify:
+1. Minecraft version and loader on the actual file page.
+2. Required libraries and their exact versions.
+3. Client/server environment.
+4. Duplicate or conflicting entity/spawn systems.
+5. A clean launch and new-world test.
+
+A final export must not contain guessed file IDs or unverified jars.
