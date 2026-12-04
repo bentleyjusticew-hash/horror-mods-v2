@@ -1,0 +1,84 @@
+{
+  "minecraft": {
+    "version": "26.3",
+    "modLoaders": [
+      {
+        "id": "fabric-0.19.5",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "ABYSSAL HORROR",
+  "version": "0.1.0",
+  "author": "bentleyjusticew-hash",
+  "files": [
+    {
+      "projectID": 852533,
+      "fileID": 9600519,
+      "required": true
+    },
+    {
+      "projectID": 1730873,
+      "fileID": 9084371,
+      "required": true
+    },
+    {
+      "projectID": 1658108,
+      "fileID": 9816603,
+      "required": true
+    },
+    {
+      "projectID": 1775380,
+      "fileID": 9932310,
+      "required": true
+    },
+    {
+      "projectID": 1317593,
+      "fileID": 9756442,
+      "required": true
+    },
+    {
+      "projectID": 1240824,
+      "fileID": 9329948,
+      "required": true
+    },
+    {
+      "projectID": 1785908,
+      "fileID": 9462252,
+      "required": true
+    },
+    {
+      "projectID": 1784174,
+      "fileID": 9734620,
+      "required": true
+    },
+    {
+      "projectID": 1794900,
+      "fileID": 9534917,
+      "required": true
+    },
+    {
+      "projectID": 539761,
+      "fileID": 9289717,
+      "required": true
+    },
+    {
+      "projectID": 306612,
+      "fileID": 9947836,
+      "required": true
+    },
+    {
+      "projectID": 388172,
+      "fileID": 8945630,
+      "required": true
+    },
+    {
+      "projectID": 1158094,
+      "fileID": 9377177,
+      "required": true
+    }
+  ],
+  "overrides": "overrides"
+}
