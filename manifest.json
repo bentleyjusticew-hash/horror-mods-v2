@@ -11,7 +11,7 @@
   "manifestType": "minecraftModpack",
   "manifestVersion": 1,
   "name": "ABYSSAL HORROR",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "bentleyjusticew-hash",
   "files": [
     {
@@ -77,6 +77,26 @@
     {
       "projectID": 1158094,
       "fileID": 9377177,
+      "required": true
+    },
+    {
+      "projectID": 1735056,
+      "fileID": 9663486,
+      "required": true
+    },
+    {
+      "projectID": 1826041,
+      "fileID": 9810139,
+      "required": true
+    },
+    {
+      "projectID": 1344335,
+      "fileID": 8931202,
+      "required": true
+    },
+    {
+      "projectID": 1708401,
+      "fileID": 8970297,
       "required": true
     }
   ],
